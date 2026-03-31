@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Qua di seguito sono andato ad integrare il framework bootstrap via CDN, utilizzando le classi di una libreria esterna, "snellendo" il file style.css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- Qua di seguito vado ad integrare i font Opens Sans, di google font, importandolo in diverse dimensioni-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap">
+    
+    <!-- Integrazione del mio foglio di stile CSS. Integrato per ultimo in modo da non permettere a quello di Bootstrap di sovrascriverlo e recepire le modifiche effettuate -->
+    <link rel="stylesheet" href="./style.css">
+    <title>Rapporto di sostenibilità - Coldiretti Verona</title> 
+</head>
+
+<body>
+    <!-- qua di seguito posiziono il blocco del logo che verrà visionato per tutta la lettura della pagina-->
+    <div class="logo-bar">
+        <img class="img-logo" src="media/logo_coldiretti.jpg" alt="Logo Coldiretti">
+        <div class="logo-line"></div>
+    </div>
+    <!-- Qua di seguito utilizzo il tag header per l'intestazione della pagina ed il posizionamento del bottone utile per andare ad effettuare il download del report di sostenibilità della società-->
+    <header class="container-fluid titolo">
+        <div class="row vh-100 text-center">
+            <div class="col-12">
+                <h1 class="text-sec display-2 h1-header">Report di Sostenibilità</h1>
+            </div>
+        <!--inizio del button per il download del report-->
+        <div class="container-fluid">
+            <div class="row pb-5">
+                <div class="col-12 text-center d-flex align-items-center justify-content-center">
+                    <a href="./media/report.pdf" type="button" download="./media/report.pdf" class="text-decoration-none btn-lg button-p">Scarica il report</a> <!-- Il tag <a> definisce un collegamento ipertestuale verso un'altra risorsa. Attraverso l'attributo href viene indicato il percorso del file o della pagina a cui il link rimanda. In questo caso viene utilizzato anche l'attributo download, che permette di scaricare il file invece di aprirlo nel browser. Il valore dell'attributo download indica il nome con cui il file verrà salvato sul dispositivo dell'utente, mentre l'attributo href specifica il percorso in cui il file è salvato all'interno del progetto. -->
+                </div>
+            </div>
+        </div>
+        <!--fine del button per il download del report-->
+        </div>
+    </header>
+        <!-- Nella sezione di seguito ho voluto dare una panoramica appena sotto all'immagine di cosa rappresenta il report di sostenibilità per coldiretti-->
+    <section class="container-fluid pt-3">
+        <div class="row pt-3 mb-5  justify-content-center">
+            <div class="col-12 text-center mx-5 px-5">
+                <p class="quote"> Il Report di Sostenibilità rappresenta uno strumento attraverso il quale Coldiretti Verona comunica in modo trasparente il proprio impatto economico, sociale e ambientale sul territorio. Attraverso questo documento l’organizzazione illustra le iniziative intraprese per promuovere uno sviluppo agricolo sostenibile e per rafforzare il legame tra agricoltori, istituzioni e cittadini. 
+                </p>
+            </div>
+        </div>
+    </section>
+   
+    <!-- Nella sezione di seguito vado a toccare gli argomenti principali del report di sostenibilità, sintetizzandoli-->
+    <section class="container-fluid">
+        <div class="row py-5 justify-content-around">
+            <div class="col-4 text-start">
+                <h3 class="h3-green">CHI SIAMO?</h3>
+                <p>Coldiretti è la più grande organizzazione di agricoltori in Italia e in Europa, con oltre 1,5 milioni di associati. La nostra missione è sostenere l’agricoltura come risorsa fondamentale per l’economia, l’ambiente e la società, promuovendo modelli produttivi responsabili e valorizzando il territorio. A livello locale, Coldiretti Verona rappresenta circa 13.000 associati e svolge un ruolo centrale nel supporto alle imprese agricole e nello sviluppo sostenibile della provincia.</p>
+            </div>
+            <div class="col-4 text-end">
+                <h3 class="h3-green ">IMPEGNO PER IL TERRITORIO E LA COMUNITA' </h3>
+                <p>Operiamo per rafforzare l’agricoltura locale e promuovere un modello di sviluppo sostenibile che metta al centro il territorio, la qualità delle produzioni e la sicurezza alimentare. Collaboriamo con istituzioni, imprese e cittadini per favorire la crescita economica e sociale della comunità.</p>
+            </div>
+        </div>
+        <div class="row py-5 justify-content-around">
+            <div class="col-4 text-start">
+                <h3 class="h3-green">SOSTENIBILITA' E FILIERA AGRICOLA</h3>
+                    <p>Uno degli obiettivi principali dell’organizzazione è promuovere una filiera agricola sostenibile, capace di valorizzare i prodotti locali e garantire qualità e sicurezza alimentare. Attraverso iniziative come il progetto Campagna Amica, favoriamo il rapporto diretto tra produttori e consumatori, sostenendo la vendita diretta, il turismo rurale e la diffusione dei prodotti a chilometro zero.</p>
+            </div>
+            <div class="col-4 text-end">
+                <h3 class="h3-green ">TUTELA DELL'AMBIENTE E DELLA BIODIVERSITA'</h3>
+                <p>Le attività promosse contribuiscono alla tutela del territorio e delle risorse naturali. Tra gli obiettivi principali vi sono la difesa della biodiversità, la valorizzazione dei prodotti tipici locali e la promozione di pratiche agricole rispettose dell’ambiente.</p>
+            </div>
+        </div>
+        <div class="row py-5 justify-content-around">
+            <div class="col-4 text-start">
+                <h3 class="h3-green">INFORMAZIONE E COINVOLGIMENTO DELLA COMUNITA'</h3>
+                    <p>Promuoviamo numerose iniziative rivolte ai cittadini e alle scuole per diffondere la cultura della sana alimentazione e del consumo consapevole. Attraverso eventi, attività educative e progetti di divulgazione, l’organizzazione contribuisce a sensibilizzare la comunità sull’importanza dell’agricoltura sostenibile.</p>
+            </div>
+            <div class="col-4 text-end">
+                <h3 class="h3-green ">COMUNICAZIONE E TRASPARENZA</h3>
+                <p>La comunicazione rappresenta un elemento fondamentale per il rapporto con gli stakeholder. Nel 2023 abbiamo diffuso circa 190 comunicati stampa e siamo stati citati circa 300 volte nei principali media locali, rafforzando la diffusione delle informazioni relative alle nostre attività e iniziative.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid">
+        <div class="row py-5 justify-content-around">
+            <div class="col-3 text-center">
+                <h3 class="h3-green">Patrimonio economico e solidità economica</h3>
+                <ul>
+                    <li class="pb-1">Al 31 dicembre 2023 il patrimonio netto di Coldiretti Verona ammonta a circa 9 milioni di euro</li>
+                    <li class="pb-1">Il patrimonio netto dimostra solidità economica dell’organizzazione e la sua capacità di generare valore per il territorio</li>
+                </ul>
+            </div>
+            <div class="col-3 text-center">
+                <h3 class="h3-green">13 mila associati nella provincia di Verona</h3>
+                <ul>
+                    <li class="pb-1">Coldiretti Verona rappresenta circa 13 mila associati</li>
+                    <li class="pb-1">costituisce un punto di riferimento per le imprese agricole del territorio e contribuendo allo sviluppo economico e sociale della provincia</li>
+                </ul>
+            </div>
+            <div class="col-3 text-center">
+                <h3 class="h3-green">Sedi e recapiti sul territorio</h3>
+                <ul>
+                    <li class="pb-1">L’organizzazione è presente sul territorio con una rete capillare</li>
+                    <li class="pb-1">15 sedi e oltre 60 recapiti, attraverso cui fornisce supporto alle aziende agricole e servizi agli associati</li>
+                </ul>
+            </div>
+            <div class="col-3 text-center">
+                <h3 class="h3-green">Fornitori e spesa</h3>
+                <ul>
+                    <li class="pb-1">Nel 2023 Coldiretti Verona ha collaborato con 579 fornitori, contribuendo alla crescita dell’economia locale e alla valorizzazione delle imprese del territorio</li>
+                    <li class="pb-1">Quasi la metà delle risorse economiche dell’organizzazione (46%) viene spesa nella provincia di Verona, favorendo lo sviluppo economico locale e sostenendo il tessuto produttivo del territorio.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+ <!-- Nella sezione di seguito vado ad inserire l'impegno verso la tutela ambientale della società-->
+<section class="container-fluid">
+    <h1 class="text-center text-sec py-5">IMPEGNO COSTANTE</h1>
+        <div class="row d-flex m-5 justify-content-center">
+            <p class="text-center fs-4">
+                Il Report di Sostenibilità 2023 rappresenta il decimo documento pubblicato, a conferma del nostro impegno costante nel monitorare e comunicare non solo il proprio impatto economico e sociale, ma anche quello ambientale sul territorio. Infatti:
+            </p>
+        </div>
+    <div class="row py-5 justify-content-around">
+            <div class="col-4 text-center">
+                <h3 class="h3-green">Adesione agli Obiettivi di Sviluppo Sostenibile dell’ONU</h3>
+                <p>Dal 2017 aderiamo agli SDGs – Sustainable Development Goals delle Nazioni Unite, impegnandoci a contribuire al raggiungimento degli obiettivi globali di sviluppo sostenibile entro il 2030</p>
+            </div>
+            <div class="col-4 text-center">
+                <h3 class="h3-green">Promozione dell’agricoltura sostenibile e del km zero</h3>
+                <p>Attraverso il progetto Campagna Amica, promuoviamo la vendita diretta dei prodotti agricoli, il turismo rurale e il consumo di alimenti locali, favorendo un modello di filiera corta più sostenibile e trasparente</p>
+            </div>
+            <div class="col-4 text-center">
+                <h3 class="h3-green">Tutela della biodiversità e del territorio</h3>
+                <p>Tra le iniziative promosse vi sono campagne per la difesa del patrimonio naturale, la tutela della biodiversità e la valorizzazione dei prodotti agricoli locali</p>
+            </div>
+            <div class="col-4 text-center">
+                <h3 class="h3-green">Supporto alle energie rinnovabili in agricoltura</h3>
+                <p>Partecipiamo con numerose iniziative e progetti che favoriscono lo sviluppo di energie rinnovabili nelle aziende agricole, contribuendo alla transizione energetica del settore primario</p>
+            </div>
+            <div class="col-4 text-center">
+                <h3 class="h3-green">Collaborazione con enti per la tutela ambientale</h3>
+                <p>Collaboriamo con istituzioni locali e con organismi territoriali per promuovere iniziative di sostenibilità ambientale e tutela del territorio</p>
+            </div>
+    </div>
+    </div>
+</section>
+
+<!--Qua di seguito il footer, ovvero il piè di pagina, chiudendo la pagina ed andando ad inserire informazioni e/o contatti della società-->
+    <footer class="container-fluid bg-sec mt-5 text-main">
+        <div class="row pt-3">
+            <div class="col-12 col-md-3 d-flex justify-content-center align-items-center flex-column">
+                <p>Coldiretti Verona</p>
+                <p class="text-center">Per un equilibrio autentico tra uomo e natura</p>
+            </div>
+            <div class="col-12 col-md-3 d-flex justify-content-center align-items-center flex-column">
+                <p>Sede legale</p>
+                <p>Viale del Lavoro, 52, 37135 Verona VR</p>
+            </div>
+            <div class="col-12 col-md-3 d-flex justify-content-center align-items-center flex-column">
+                <p>Contatti</p>
+                <p>045 8678211 - verona@coldiretti.it</p>
+            </div>
+            <div class="col-12 col-md-3 d-flex justify-content-center align-items-center flex-column">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5601.915356323618!2d10.976918!3d45.410193!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477f5f9cce2b2dc9%3A0xde2bfbdf0144bd45!2sViale%20del%20Lavoro%2C%2052%2C%2037135%20Verona%20VR%2C%20Italia!5e0!3m2!1sit!2sus!4v1773477593052!5m2!1sit!2sus" width="200" height="100" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </footer>
+    
+    
+    <!-- Script per importare bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+</body>
+</html>

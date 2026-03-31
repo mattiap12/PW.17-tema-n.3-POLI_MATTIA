@@ -1,0 +1,97 @@
+h1, h2, h3, h4, .h1, .h2, .h3{
+    font-family: 'Open Sans', sans-serif;} /*A tutti i titoli ho voluto dare il font Open sans*/
+
+:root{ 
+--main:#ffffff;
+--sec: #008A2E;
+--acc: #86B817;     
+}  /*Ho scelto dei colori pertinenti a quelli dell'azienda*/
+        
+body{
+    background-color: var(--main);
+    font-family: 'Open Sans', sans-serif;
+}
+
+.text-main{
+    color: var(--main);
+}
+
+.text-sec{
+    color: var(--sec);
+}
+
+.bg-sec{
+    background-color: var(--sec);
+}
+
+.h3-green{
+    color: var(--sec) ;
+}
+
+.logo-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 15px 0 10px 0;
+}
+
+.img-logo {
+    max-width: 50px;
+    height: auto;
+}
+
+.logo-line {
+    width: 100%;
+    height: 2px;
+    background-color: #008A2E;
+    margin-top: 10px;
+} /*qua ho messo il logo centrato e creato un blocco che scorresso con la pagine mentre viene visualizzata*/
+
+.titolo{
+    background: linear-gradient(var(--main), transparent) , url(./media/coldiretti_image.jpg);
+    padding-top: 120px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+li{
+    font-size: large;
+}
+
+.h1-header{
+    letter-spacing: 10px;
+    margin-top: 50px;
+}
+
+.quote{
+    font-size: x-large;
+}
+
+.button-p{
+    color: #ececec;
+    padding-top:15px;
+    padding-left: 75px;
+    padding-bottom: 15px;
+    padding-right: 75px;
+    background-color: #008A2E;
+    border-radius: 10px;
+}
+
+.button-p:hover{
+    background-color: #ececec;
+    color: #FFD200;
+}
+
+
+
